@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/21"
+      fx:controller="com.example.taskdisplay.TableController">
+    <children>
+        <TableView fx:id="taskTable" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity"
+                   minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0">
+            <columns>
+                <TableColumn fx:id="taskColumn" prefWidth="352.800048828125" text="Task"/>
+                <TableColumn fx:id="deadlineColumn" prefWidth="247.20001220703125" text="Deadline"/>
+            </columns>
+        </TableView>
+    </children>
+</VBox>

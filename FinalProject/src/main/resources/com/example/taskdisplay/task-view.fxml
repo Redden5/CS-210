@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.taskdisplay.TaskController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <children>
+        <BorderPane prefHeight="458.0" prefWidth="407.0">
+            <top>
+                <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                    <children>
+                        <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="56.0" prefWidth="407.0" text="Task Manager" textAlignment="CENTER">
+                            <font>
+                                <Font name="System Bold" size="25.0" />
+                            </font>
+                        </Label>
+                        <Button fx:id="addTask" layoutX="14.0" layoutY="87.0" mnemonicParsing="false" onMouseClicked="#onAddButtonClick" text="Add Task" textAlignment="CENTER" />
+                        <Button fx:id="deleteTask" layoutX="165.0" layoutY="87.0" mnemonicParsing="false" onMouseClicked="#onDeleteButtonClick" text="Delete Task" textAlignment="CENTER" />
+                        <Button fx:id="displayTasks" layoutX="306.0" layoutY="87.0" mnemonicParsing="false" onMouseClicked="#onDisplayButtonClick" text="Display Tasks" textAlignment="CENTER" />
+                    </children>
+                </AnchorPane>
+            </top>
+            <center>
+                <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                    <children>
+                        <TextField fx:id="taskName" layoutX="8.0" layoutY="68.0" prefHeight="70.0" prefWidth="392.0" promptText="Enter Task:" />
+                        <TextField fx:id="taskDeadLine" layoutX="8.0" layoutY="170.0" prefHeight="70.0" prefWidth="392.0" promptText="Enter Task Deadline: yyyy-mm-dd" />
+                    </children>
+                </AnchorPane>
+            </center>
+        </BorderPane>
+    </children>
+</VBox>
